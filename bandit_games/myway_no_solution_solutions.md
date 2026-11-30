@@ -1,4 +1,3 @@
-cat << 'EOF' > bandit-games/README.md
 # OverTheWire: Bandit — Concept Notes (Levels 0–11)
 
 > **Spoiler Policy:** In accordance with OverTheWire guidelines, these notes contain zero passwords, flags, or copy-paste command solutions—only the core Linux and security concepts practiced at each stage.
