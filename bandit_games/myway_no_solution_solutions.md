@@ -16,4 +16,3 @@
 | **9** | Only look through the human-readable characters and remove anything that isn't preceded by at least two `=`. |
 | **10** | Decode the encoded file. |
 | **11** | Just climb down the way you came up from. |
-EOF
